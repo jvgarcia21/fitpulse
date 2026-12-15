@@ -1,0 +1,38 @@
+const common = { primary: "#3C65F5", onPrimary: "#FFFFFF" };
+export const graphite = {
+  ...common,
+  canvas: "#0E1117",
+  surface: "#191E29",
+  ink: "#F3F5F8",
+  muted: "#B7BEC8",
+  line: "#828A96",
+  divider: "#2B3343",
+  highlight: "#96B2FF",
+  focus: "#C2D3FF",
+  avatar: "#42474F",
+  avatarAlt: "#555B66",
+  avatarInk: "#FFFFFF",
+  error: "#FFABAB",
+  disabled: "#444A55",
+  onDisabled: "#E1E5EB",
+  status: "light" as const,
+};
+export const light = {
+  ...common,
+  canvas: "#FAFBFD",
+  surface: "#E9EDF2",
+  ink: "#171B21",
+  muted: "#48515E",
+  line: "#737C89",
+  divider: "#CCD1D9",
+  highlight: "#2449C9",
+  focus: "#1538AE",
+  avatar: "#D7DBE2",
+  avatarAlt: "#C4CAD4",
+  avatarInk: "#20242A",
+  error: "#A02230",
+  disabled: "#DCE0E8",
+  onDisabled: "#394352",
+  status: "dark" as const,
+};
+export const palette = graphite;
